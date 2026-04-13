@@ -1,0 +1,3 @@
+[2026-03-10 14:00:09] INFO: Meter detection for big_6.jpg: 1 boxes, 127.68ms
+[2026-03-10 14:00:11] INFO: Processing big_6.jpg (1 boxes, 127.68ms)
+[2026-03-10 14:00:12] INFO: Pipeline finished. Results written to output/results.json

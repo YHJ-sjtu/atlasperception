@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>atlas_meter</name>
+  <version>0.0.1</version>
+  <description>ROS2 wrapper for Atlas meter reading pipeline with flag-triggered execution.</description>
+  <maintainer email="dev@example.com">dev</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>sensing_msgs</depend>
+  <depend>sensing_data_manager</depend>
+  <exec_depend>cv_bridge</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
