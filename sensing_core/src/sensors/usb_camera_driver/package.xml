@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>usb_camera_driver</name>
+  <version>0.0.1</version>
+  <description>Simple USB camera driver publishing Image and alive topics.</description>
+  <maintainer email="maintainer@example.com">maintainer</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_cmake_python</buildtool_depend>
+
+  <build_depend>ament_python</build_depend>
+  <exec_depend>ament_python</exec_depend>
+  <exec_depend>opencv-python</exec_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>cv_bridge</exec_depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

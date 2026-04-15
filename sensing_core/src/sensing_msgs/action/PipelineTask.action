@@ -1,0 +1,25 @@
+# Generic pipeline task action for sensing function nodes
+
+# Goal
+string task_name
+string input_image_path
+bool use_latest
+string output_dir
+int32 device_id
+string model_path
+string extra_json
+string task_id
+string minitask_id
+---
+# Result
+bool success
+string message
+string result_json
+string result_path
+string input_image_path
+string task_id
+string minitask_id
+---
+# Feedback
+string stage
+float32 progress
